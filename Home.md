@@ -15,3 +15,5 @@ Møte 06/02/20
 
 07/02/20
 Ikke et offisielt møte, men de på gruppen som hadde jobbet med libgdx og kodedelen møttes for å se om vi kom noe lenger med det å få vist brettet. Med litt hjelp fra en person fra en annen gruppe fikk vi fram brettet, ved å endre en linje som tydeligvis ikke var helt riktig. Etter det jobbet vi litt videre gjennom tutorialen før det ble tatt helg.
+
+NB: Vi så ikke denne kunngjøringen om at man måtte comitte med en FINAL tag før like før fristen og rakk ikke å sette oss inn i hvordan dette skulle gjøres før fristen.
