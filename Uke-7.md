@@ -1,0 +1,3 @@
+12/02/20
+
+Vi har begynt å lage en uml som er plan for å implementere klassen i forhold til spillet. Vi har også fikset ReadME ut i fra mangler vi så. Gått gjennom koden vi lagde sist gang og fikset på den og fjernet kommenterte linjer. Diskutert å laget en plan for hva vi skal gjøre videre. Snakket om spillreglene og hvordan spillet skal fungere, samt hvordan vi planlegger å gjøre dette. Neste møte blir i neste uke, på grunn av at flere har eksamen og mye å gjøre ellers.
