@@ -1,3 +1,3 @@
 Onsdag 19/02/20
 
-Vi har begynt å skrive på deloppgave 1 til obligatorisk innlevering 2 og vi har kommet godt i gang med koding av både player og direction.
+Vi har begynt å skrive på deloppgave 1 til obligatorisk innlevering 2 og vi har kommet godt i gang med koding av både player og direction. Ble enige om å møtes torsdag 20/02/20, Føltes litt bedre når vi nå kom i gang med å skrive noe av vår egen kode og ikke bare kopierte instruksjoner fra en veiledning. Brukte litt tid på å få satt opp Maven på en av gruppemedlemmenes maskiner som inntil nå ikke hadde fått til å kjøre spillprogammet. Anna hadde veldig lyst til å jobbe med main menu til spillet, i løpet av i morgendagen vil vi da slå fast hva vi trenger å kunne velge på main menu.
