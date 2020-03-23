@@ -1,0 +1,1 @@
+Mandag 23/03/2020 Fikset mer på klassediagram, krav og tester. Samtidig har vi fått conveyerbelts til å fungere.
