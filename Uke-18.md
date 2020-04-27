@@ -1,0 +1,1 @@
+Mandag 27/04/2020 Jobbet mer med gamescreen og pushet en ComputerPlayer
