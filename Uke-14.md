@@ -1,0 +1,1 @@
+Vi hadde innleveringer i diverse andre fag denne uken så det ble ingen møter da alle hadde noe annet å jobbe med + vi hadde ikke fått ut neste innlevering enda.
