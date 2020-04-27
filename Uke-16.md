@@ -1,0 +1,1 @@
+Onsdag 15/04/2020 Vi møttes for å planlegge hva vi skulle gjøre videre.
