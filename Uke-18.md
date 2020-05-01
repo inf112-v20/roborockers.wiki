@@ -4,3 +4,6 @@ Tirsdag 28/04/2020 Jobbet med å få visningsområdet med kort og map til å bli
 
 Onsdag 29/04/2020 
 Vi jobbet videre med å grafisk vise kort på skjermen, kunne velge kort og bruke de. Jobbet også med å fikse små buggs. Alle unntatt Vegard var tilstedet på onsdag. 
+
+Fredag 01/05/2020 - 
+blabalbal 
