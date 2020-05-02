@@ -7,3 +7,6 @@ Vi jobbet videre med å grafisk vise kort på skjermen, kunne velge kort og bruk
 
 Fredag 01/05/2020 - 
 Laget flere spillere, lagt til et map, jobbet med å fikse menyskjermen for å se et lite utklipp av de forskjellige mapene man kan velge. Prøvde å finne bugs og ordne opp i dette. Jobbet også med presentasjonen vi skal ha tirsdag 5. mai. +MER(FULLFØR)
+
+Lørdag 02/05/2020
+blabla
