@@ -9,4 +9,4 @@ Fredag 01/05/2020 -
 Laget flere spillere, lagt til et map, jobbet med å fikse menyskjermen for å se et lite utklipp av de forskjellige mapene man kan velge. Prøvde å finne bugs og ordne opp i dette. Jobbet også med presentasjonen vi skal ha tirsdag 5. mai. +MER(FULLFØR)
 
 Lørdag 02/05/2020
-Jobbet mer med skrive oppgaven for innlevering 4, fikset menyskjermen slik at den viser de to ulike brettene man kan velge mellom. blabla
+Jobbet mer med skrive oppgaven for innlevering 4, fikset menyskjermen slik at den viser de to ulike brettene man kan velge mellom. Vi har også sett etter flere bugs og prøvd å fikse dette.
