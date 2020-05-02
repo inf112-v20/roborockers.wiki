@@ -6,4 +6,4 @@ Onsdag 29/04/2020
 Vi jobbet videre med å grafisk vise kort på skjermen, kunne velge kort og bruke de. Jobbet også med å fikse små buggs. Alle unntatt Vegard var tilstedet på onsdag. 
 
 Fredag 01/05/2020 - 
-Laget flere spillere, lagt til et map, jobbet med å fikse menyskjermen for å se et lite utklipp av de forskjellige mapene man kan velge. +MER(FULLFØR)
+Laget flere spillere, lagt til et map, jobbet med å fikse menyskjermen for å se et lite utklipp av de forskjellige mapene man kan velge. Prøvde å finne bugs og ordne opp i dette. +MER(FULLFØR)
