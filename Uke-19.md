@@ -3,3 +3,5 @@ Mandag 04.05.20 - Ble enige om hva som skulle bli presentert, hvordan prosjektet
 Tirsdag 05.05.20 - Vi møttes litt før klokken 12 for å gjøre oss klar til presentasjon, passet på at alle var til stedet og visste hvem som skulle si og gjøre hva. Alle var til stedet under presentasjonen. 
 
 Onsdag 06.05.20 - Vi jobbet videre med å fikse bugs i spillet. Ordnet slik at programkortene funker optimalt. Begynte å lage på det endelige klassediagrammet med oversikt over alle klassene. Begynte å skrive noen manuelle tester, og fikset på project board. Alle unntatt Vegard var til stedet. 
+
+Torsdag 07.05.20 - Nå nærmer det seg innlevering og vi gjorde oss ferdig med klassediagrammet. Vi fikk laget noen manuelle tester, fikset opp i known bugs og kortene fungerer nå slik som de skal. Så priket litt på selve skrive delen av oppgaven og skrev noen JUnit tester. Alle unntatt Vegard var til stedet. 
